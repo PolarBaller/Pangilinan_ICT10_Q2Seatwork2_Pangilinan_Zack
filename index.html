@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="EN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css" />
+<script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+   <title>Sum Generator</title>  
+<style>
+.container{
+    background-color: burlywood;
+    text-align: left;
+    padding: 10px;
+    width: 50%;
+    margin: auto;
+    text-align: justify;
+    
+    
+   
+    
+}
+.container2{
+    background-color: white;
+    padding: 5px
+    
+     
+}
+
+    
+p{
+    outline: white;
+    font-family: 'Times New Roman', Times, serif;}
+    
+
+
+
+
+input{
+    padding: 5px;                   
+    width: 500px; 
+    height: 15px; 
+    border: 1px solid grey; 
+    text-align:justify ;
+    
+
+}
+
+label{
+    display: inline-block;
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: sans-serif;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    
+}
+
+button{
+    display: inline-block;
+    background-color: brown;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: sans-serif;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    width: 100%;
+    
+
+.container3{
+ background-color: white;
+ width: 50%;
+ float: left;
+}
+
+.container4{
+    background-color: white;
+    width: 50%;
+    float: right;
+    
+    
+}
+
+
+
+
+
+
+
+      
+</style>
+</head>
+<body>
+   <br> <br>
+    <div class="container"> 
+        <div class="container2">
+            
+<p style="text-align: center; font-size:xx-large;">Student Grade Calculator</p>
+<form>
+    <label for="firstname">First Name</label> <br>
+ <input type="name" id="firstname" placeholder="First name."> <Br> <br>
+
+  <label for="lastname">Last Name</label> <br>
+ <input type="name" id="lastname" placeholder="Last name.">  
+ 
+</form>
+
+<p style="font-size: large;">Enter your grades:</p>
+
+   <div class="container3" id="container3">
+ <label for="input1">SCIENCE</label> <br> 
+ <input type="text" id="input1" placeholder="Enter grade."> <br> <br>
+
+<label for="input2">ENGLISH</label> <br>
+  <input type="text" id="input2" placeholder="Enter grade."> <br> <br>
+ 
+ <label for="input3">ICT</label> <br>
+ <input type="text" id="input3" placeholder="Enter grade."> <br> <br>
+     </div>
+   
+   <div class="container4" id="container4">
+ <label for="input4">MATH</label> <br>
+  <input type="text" id="input4" placeholder="Enter grade."> <br> <br>
+
+ <label for="input5">FILIPINO</label> <br>
+  <input type="text" id="input5" placeholder="Enter grade."> <br> <br>
+
+ <label for="input6">PE</label> <br>
+  <input type="text" id="input6" placeholder="Enter grade."> <br> <br>
+       </div>
+
+  </div>
+
+<button type="submit" py-click="average_grade">Calculate GWA</button> 
+    <div id="output1"></div>
+    
+
+
+
+    </div>
+    </div>
+    <script type="py" src="main.py"></script>
+</body>
+</html>
